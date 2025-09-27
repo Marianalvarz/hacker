@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "561799017053",
+    "firebase_url": "https://safebox-40c70-default-rtdb.firebaseio.com",
+    "project_id": "safebox-40c70",
+    "storage_bucket": "safebox-40c70.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:561799017053:android:532098d84e180c1258d3b4",
+        "android_client_info": {
+          "package_name": "com.sigmotoa.saveboxapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyByXEac2Gmhs5LLg9fB4mBMv9f0gFm2ZeE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
